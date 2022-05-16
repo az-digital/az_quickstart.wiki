@@ -1,6 +1,6 @@
 ## Update release branches
 
-Follow these steps for each `$RELEASE_BRANCH` that needs a new new release.
+Follow these steps for each `$RELEASE_BRANCH` (e.g. `2.2.x`) that needs a new new release.
 
 1. Create "pick list" of `$COMMIT` references in the [main branch](https://github.com/az-digital/az_quickstart/commits/main) that need to be included in each release branch.  The "Copy full commit SHA" button in the GitHub UI is useful for this
 
