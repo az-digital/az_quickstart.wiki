@@ -1,0 +1,51 @@
+## Update release branches
+
+Follow these steps for each `$RELEASE_BRANCH` that needs a new new release.
+
+1. Create "pick list" of `$COMMIT` references in the [main branch](https://github.com/az-digital/az_quickstart/commits/main) that need to be included in each release branch.  The "Copy full commit SHA" button in the GitHub UI is useful for this
+
+	  ![Screen Shot 2022-04-15 at 3 07 13 PM](https://user-images.githubusercontent.com/471936/163648281-89f41604-b923-4705-9fbf-3fc7c3876286.png)
+
+2. Create a local clone the Quickstart repo and checkout the $RELEASE_BRANCH
+	  ```
+	  git clone git@github.com:az-digital/az_quickstart.git
+	  cd az_quickstart
+      git checkout ${RELEASE_BRANCH}
+	  ```
+
+3. Run `git cherry-pick` for each `$COMMIT` in the pick list
+	  ```
+	  # For each main branch $COMMIT reference to be included in the release:
+	  git cherry-pick ${COMMIT}
+	  ```
+
+4. If any errors are encountered, it may be necessary to address merge conflicts and then run `git cherry-pick --continue` or `git cherry-pick --abort` after each `git cherry pick ${COMMIT}` command.
+
+5. Generate release notes snippet with the following `git log` command using the $LAST_RELEASE_TAG (e.g. `2.2.5`) as the starting point
+	  ```
+	  git log ${LAST_RELEASE_TAG}..HEAD --pretty='format:- %s'
+	  ```
+
+6. Push changes to origin
+	  ```
+	  git push origin ${RELEASE_BRANCH}
+	  ```
+
+## Create release
+
+1.  From the [Actions tab](https://github.com/az-digital/az_quickstart/actions) on the `az_quickstart` repo on GitHub, select `Create Rlease` from the list of available workflows in the sidebar:
+	![Screen Shot 2022-04-15 at 3 21 50 PM](https://user-images.githubusercontent.com/471936/163649117-c98ec3f0-92b4-4a8e-8d5a-8d754912294d.png)
+
+2.  Click the `Run worflow` dropdown button, select correct `$RELEASE_BRANCH` in the `Use workflow from` dropdown, provide the new release tag name, e.g. `2.2.5`, as the `The version to tag and release` value, and then click the `Run workflow` button
+	![Screen Shot 2022-04-15 at 3 26 52 PM](https://user-images.githubusercontent.com/471936/163649605-7bfe8a52-4ced-4aed-a372-30b2e3656d7e.png)
+
+3. From the [code tab](https://github.com/az-digital/az_quickstart) of the `az_quickstart` repo on GitHub, click on the new release in the right sidebar
+	![Screen Shot 2022-04-15 at 3 38 03 PM](https://user-images.githubusercontent.com/471936/163650083-56976e0a-e84c-49a0-88b3-203c042db514.png)
+
+4. Click the pencil icon to edit the release
+	![Screen Shot 2022-04-15 at 3 41 45 PM](https://user-images.githubusercontent.com/471936/163650264-f525b6c1-5333-425e-8b72-462529d2a129.png)
+
+5.  Paste the release notes snippet into the release description and click `Update Release`
+	![Screen Shot 2022-04-15 at 3 49 05 PM](https://user-images.githubusercontent.com/471936/163650505-9b678847-e4c5-442c-8734-c8b943a45d88.png)
+
+	
