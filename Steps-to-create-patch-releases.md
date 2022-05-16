@@ -6,7 +6,7 @@ Follow these steps for each `$RELEASE_BRANCH` that needs a new new release.
 
 	  ![Screen Shot 2022-04-15 at 3 07 13 PM](https://user-images.githubusercontent.com/471936/163648281-89f41604-b923-4705-9fbf-3fc7c3876286.png)
 
-2. Create a local clone the Quickstart repo and checkout the $RELEASE_BRANCH
+2. Create a local clone the Quickstart repo and checkout the `$RELEASE_BRANCH`
 	  ```
 	  git clone git@github.com:az-digital/az_quickstart.git
 	  cd az_quickstart
@@ -21,7 +21,7 @@ Follow these steps for each `$RELEASE_BRANCH` that needs a new new release.
 
 4. If any errors are encountered, it may be necessary to address merge conflicts and then run `git cherry-pick --continue` or `git cherry-pick --abort` after each `git cherry pick ${COMMIT}` command.
 
-5. Generate release notes snippet with the following `git log` command using the $LAST_RELEASE_TAG (e.g. `2.2.5`) as the starting point
+5. Generate release notes snippet with the following `git log` command using the `$LAST_RELEASE_TAG` (e.g. `2.2.5`) as the starting point
 	  ```
 	  git log ${LAST_RELEASE_TAG}..HEAD --pretty='format:- %s'
 	  ```
@@ -33,7 +33,7 @@ Follow these steps for each `$RELEASE_BRANCH` that needs a new new release.
 
 ## Create release
 
-1.  From the [Actions tab](https://github.com/az-digital/az_quickstart/actions) on the `az_quickstart` repo on GitHub, select `Create Rlease` from the list of available workflows in the sidebar:
+1.  From the [Actions tab](https://github.com/az-digital/az_quickstart/actions) on the `az_quickstart` repo on GitHub, select `Create Release` from the list of available workflows in the sidebar:
 	![Screen Shot 2022-04-15 at 3 21 50 PM](https://user-images.githubusercontent.com/471936/163649117-c98ec3f0-92b4-4a8e-8d5a-8d754912294d.png)
 
 2.  Click the `Run worflow` dropdown button, select correct `$RELEASE_BRANCH` in the `Use workflow from` dropdown, provide the new release tag name, e.g. `2.2.5`, as the `The version to tag and release` value, and then click the `Run workflow` button
