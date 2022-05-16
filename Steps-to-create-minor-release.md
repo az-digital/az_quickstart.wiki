@@ -18,3 +18,5 @@
     * https://github.com/az-digital/az-quickstart-scaffolding/blob/2.2.x/.probo.yaml#L7
 
 6. Create initial release (e.g. `2.3.0-alpha1`, `2.3.0-rc1`, `2.3.0`).
+
+7. Ensure GitHub branch protection rules are enabled for the new release branch (e.g. `2.3.x`) for both the `az-digital/az_quickstart` and `az-digital/az-quickstart-scaffolding` repos.
