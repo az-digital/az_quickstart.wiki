@@ -25,6 +25,7 @@ Follow these steps for each `$RELEASE_BRANCH` (e.g. `2.2.x`) that needs a new ne
 	  ```
 	  git log ${LAST_RELEASE_TAG}..HEAD --pretty='format:- %s'
 	  ```
+You'll use this in step 4 of the Create Release process.
 
 6. Push changes to origin
 	  ```
