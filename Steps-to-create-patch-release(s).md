@@ -21,11 +21,11 @@ Follow these steps for each `$RELEASE_BRANCH` (e.g. `2.2.x`) that needs a new ne
 
 4. If any errors are encountered, it may be necessary to address merge conflicts and then run `git cherry-pick --continue` or `git cherry-pick --abort` after each `git cherry pick ${COMMIT}` command.
 
-5. Generate release notes snippet with the following `git log` command using the `$LAST_RELEASE_TAG` (e.g. `2.2.5`) as the starting point
+5. Generate release notes snippet with the following `git log` command using the `$LAST_RELEASE_TAG` (e.g. `2.2.5`) as the starting point. You'll use this in step 4 of the Create Release process.
 	  ```
 	  git log ${LAST_RELEASE_TAG}..HEAD --pretty='format:- %s'
 	  ```
-You'll use this in step 4 of the Create Release process.
+
 
 6. Push changes to origin
 	  ```
