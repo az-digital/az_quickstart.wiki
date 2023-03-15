@@ -8,9 +8,8 @@ Follow these steps for each `$RELEASE_BRANCH` (e.g. `2.2.x`) that needs a new ne
 
 2. Create a local clone the Quickstart repo and checkout the `$RELEASE_BRANCH`
 	  ```
-	  git clone git@github.com:az-digital/az_quickstart.git
-	  cd az_quickstart
-      git checkout ${RELEASE_BRANCH}
+	  git clone -b ${RELEASE_BRANCH} -- git@github.com:az-digital/az_quickstart.git ${RELEASE_NAME}
+	  cd ${RELEASE_NAME}
 	  ```
 
 3. Run `git cherry-pick` for each `$COMMIT` in the pick list
