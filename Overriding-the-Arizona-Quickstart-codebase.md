@@ -19,7 +19,7 @@ Inside your site's codebase
 Outside your site's codebase, clone a copy of [az-digital/az_quickstart](https://github.com/az-digital/az_quickstart)
 
 **Important!** Once cloned, you must check out a version equal or greater than the site you would like to patch's codebase via git 
-For example, if your site is on Quickstart version 2.2.8, then you must check out that version or any later version 2.2.9 or 2.3.x)
+For example, if your site is on Quickstart version `2.2.8`, then you must check out that version or any later version `2.2.9` or `2.3.x`)
 
 1. Alter the config
 2. Export it
