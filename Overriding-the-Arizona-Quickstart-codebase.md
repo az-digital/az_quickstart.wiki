@@ -35,9 +35,9 @@ git diff main > name-of-patch-file.diff
 6. Add the patch to your site specific `composer.json` `patches` section.
 ```
 "extra": {
-           "patches": {
-"az-digital/az_quickstart": "patches/composer/name-of-patch-file.diff"
-}
+    "patches": {
+        "az-digital/az_quickstart": "patches/composer/name-of-patch-file.diff"
+    }
 }
 ```
 7. Run composer update.
