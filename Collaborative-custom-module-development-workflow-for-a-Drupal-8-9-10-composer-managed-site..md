@@ -1,4 +1,4 @@
-## Because managing a custom module by itself unlocks a lot of great things.
+_Because managing a custom module by itself unlocks a lot of great things._
 
 My team wanted to build custom Drupal modules in a collaborative way, with an approval workflow, an issue queue, and a git workflow with inline code comments.
 
