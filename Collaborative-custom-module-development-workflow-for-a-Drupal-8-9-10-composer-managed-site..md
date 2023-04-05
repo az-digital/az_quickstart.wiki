@@ -30,26 +30,26 @@ An example module can be found here: https://github.com/az-digital/azqs_module_p
 
 Your new module's composer.json file should look [similar to this one](https://github.com/az-digital/azqs_module_project/blob/main/composer.json).
 
-*   The type key should be drupal-custom-module.
-*   The name key should be your module's namespace on github.
-*   The description key should describe what your module is for.
-*   The require key defines composer dependencies.
+*   The `type` key should be `drupal-custom-module`.
+*   The `name` key should be your module's namespace on github.
+*   The `description` key should describe what your module is for.
+*   The `require` key defines composer dependencies (i.e. `drupal/feeds`).
 
-Your new module's az\_module\_name.info.yml file should look [similar to this one](https://github.com/az-digital/azqs_module_project/blob/main/azqs_module_project.info.yml).
+Your new module's `az_module_name.info.yml` file should look [similar to this one](https://github.com/az-digital/azqs_module_project/blob/main/azqs_module_project.info.yml).
 
-*   The name key should be the human readable module name
-*   The description key should be a short description of what the module is for.
-*   The type key should be module
-*   The core\_version\_requirement key should denote which versions of drupal your module is compatible with.
-*   The package key can be used to add your module to a group.
+*   The `name` key should be the human readable module name
+*   The `description` key should be a short description of what the module is for.
+*   The `type` key should be module
+*   The `core_version_requirement` key should denote which versions of Drupal your module is compatible with.
+*   The `package` key can be used to add your module to a group.
 
 In the end you should have a directory tree like this.  
   
-az\_module\_name (folder)
+`az_module_name` (folder)
 
-*   az\_module\_name.info.yml 
-*   composer.json
-*   README.md
+*   `az_module_name.info.yml`
+*   `composer.json`
+*   `README.md`
 
   
 Now that you have a barebones Drupal module that doesn't do anything and is hosted in your organizations Github namespace, you can move on to integrating your Github workflow with your Pantheon workflow.
@@ -66,21 +66,23 @@ Make sure to give it a good name, and copy the token somewhere that you can acce
 **Step four**: In your local copy of your pantheon site, or via SFTP in the root directory that contains your SITE SPECIFIC composer.json  
 Add a file called auth.json, that has the following in it:
 
+```
 { "http-basic": { "github.com": { "username": "your-machine-user-name", "password": "ghp\_your-machine-user-token" } } }
+```
 
 **Step five**: In your pantheon site specific composer.json file:  
 Add the following to the REPOSITORIES section:
 
-"repositories": \[ { "type": "vcs", "url": "git@github.com:az-digital/az\_module\_name.git" } \],
+`"repositories": [ { "type": "vcs", "url": "git@github.com:az-digital/az_module_name.git" } ],`
 
-And to the REQUIRE section
+And to the `require` section
 
-"require": { "az-digital/az\_module\_name": "dev-main" },
+`"require": { "your-github-organization/az_module_name": "dev-main" },`
 
-**Step six**: delete the composer.lock file and add and commit all changes.  
+**Step six**: delete the `composer.lock` file and add and commit all changes.  
 Before committing and after adding you should see this in git status
 
-Changes to be committed: (use "git restore --staged <file>..." to unstage) new file: auth.json modified: composer.json deleted: composer.lock
+Changes to be committed: (use "`git restore --staged <file>`..." to unstage) new file: `auth.json` modified: `composer.json` deleted: `composer.lock`
 
 **Step seven**: push to dev and check pantheon dashboard for any errors, or run composer install.
 
