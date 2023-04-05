@@ -73,11 +73,15 @@ Add a file called auth.json, that has the following in it:
 **Step five**: In your pantheon site specific composer.json file:  
 Add the following to the REPOSITORIES section:
 
-`"repositories": [ { "type": "vcs", "url": "git@github.com:az-digital/az_module_name.git" } ],`
+```
+"repositories": [ { "type": "vcs", "url": "git@github.com:az-digital/az_module_name.git" } ],
+```
 
 And to the `require` section
 
-`"require": { "your-github-organization/az_module_name": "dev-main" },`
+```
+"require": { "your-github-organization/az_module_name": "dev-main" },
+```
 
 **Step six**: delete the `composer.lock` file and add and commit all changes.  
 Before committing and after adding you should see this in git status
