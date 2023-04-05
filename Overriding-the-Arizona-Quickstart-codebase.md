@@ -29,7 +29,7 @@ For example, if your site is on Quickstart version 2.2.8, then you must check ou
 ```
 git diff main > name-of-patch-file.diff
 ```
-(replace main in the command above with the tag or branch you checked out.)
+(replace `main` in the command above with the tag or branch you checked out.)
 
 5. Put the patch in `patches/composer` folder within your Pantheon site codebase.
 6. Add the patch to your site specific `composer.json` `patches` section.
