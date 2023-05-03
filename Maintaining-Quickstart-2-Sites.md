@@ -14,7 +14,7 @@ Currently, Arizona Digital supports the two most recent [minor releases of Arizo
 
 #### Applying Quickstart code updates via Pantheon upstream updates
 
-#### Applying Quickstart code updates with composer
+#### Applying Quickstart code updates manually with composer
 
 - `composer install` will install updates and pull in dev dependencies, and also apply patches if they exist.
 - `composer install  --no-dev` will install updates, and will remove dev dependencies, and also apply patches if they exist.
@@ -47,14 +47,20 @@ Importing distribution updates can be done via the command line:
 drush config-distro-update
 ```
 
-
-
-## Making changes within Drupal
-## Adding custom modules
-## Adding contrib modules with Composer
 ## Applying new minor releases
 
-## Overriding the Arizona Quickstart codebase
+* Check the [release notes](https://github.com/az-digital/az_quickstart/releases) for the minor release to see if any extra steps are needed when upgrading
+
+
+## Adding custom modules
+
+* Consider using the [az-digital/azqs_module_project](https://github.com/az-digital/azqs_module_project) template as a starting point (especially for modules you anticipate using on multiple sites).
+
+
+## Adding contrib modules with composer
+
+## Making changes within Drupal
+### Overriding the Arizona Quickstart codebase
 
 In order to take advantage of the automated upstream updates for Quickstart 2, it is best to not override the az_quickstart installation profile source code, however, sometimes it has to be done.
 
