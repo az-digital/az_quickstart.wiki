@@ -1,6 +1,55 @@
-* Applying updates
-* Applying distribution updates
-* Making changes within Drupal
-* Adding custom modules
-* Adding contrib modules with Composer
-* Applying new minor releases
+## Applying updates
+## Applying distribution updates
+## Making changes within Drupal
+## Adding custom modules
+## Adding contrib modules with Composer
+## Applying new minor releases
+
+## Overriding the Arizona Quickstart codebase
+
+In order to take advantage of the automated upstream updates for Quickstart 2, it is best to not override the az_quickstart installation profile source code, however, sometimes it has to be done.
+
+Examples for when to do this:
+
+* Altering migration files
+* Front-porting a feature to a live site before it is accepted in Arizona Digital
+* You disagree with Arizona Digital on something that is hard-coded.
+
+**Disclaimer**: Arizona Digital cannot provide support for overridden codebases sustainably, therefore the policy is that codebases with overrides are not supported.
+
+The Quickstart 2 composer configuration allows patching composer projects (which az-digital/az_quickstart is one of), here's how:
+
+
+Inside your site's codebase
+
+1. Create a folder at the site root called "`patches`"
+2. In the `patches` folder create a folder called "`composer`"
+
+Outside your site's codebase, clone a copy of [az-digital/az_quickstart](https://github.com/az-digital/az_quickstart)
+
+**Important!** Once cloned, you must check out a version equal or greater than the site you would like to patch's codebase via git 
+For example, if your site is on Quickstart version `2.2.8`, then you must check out that version or any later version `2.2.9` or `2.3.x`)
+
+1. Alter the config
+2. Export it
+3. Overwrite the config in a quickstart clone.
+4. Make a patch (the patch file can be pretty large, or you can make separate patches per issue)
+
+```
+git diff main > name-of-patch-file.diff
+```
+(replace `main` in the command above with the tag or branch you checked out.)
+
+5. Put the patch in `patches/composer` folder within your Pantheon site codebase.
+6. Add the patch to your site specific `composer.json` `patches` section.
+```
+"extra": {
+    "patches": {
+        "az-digital/az_quickstart": "patches/composer/name-of-patch-file.diff"
+    }
+}
+```
+7. Run composer update.
+8. Repeat for each override.
+
+
