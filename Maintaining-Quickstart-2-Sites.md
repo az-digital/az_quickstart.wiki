@@ -1,11 +1,44 @@
-## Applying updates
-## Applying distribution updates
-## Making changes within Drupal
-## Adding custom modules
-## Adding contrib modules with Composer
-## Applying new minor releases
+# Updating Quickstart
 
-## Overriding the Arizona Quickstart codebase
+Currently, Arizona Digital supports the two most recent [minor releases of Arizona Quickstart](https://github.com/az-digital/az_quickstart/blob/main/RELEASES.md).
+
+## Applying updates
+
+- `composer install` will install updates and pull in dev dependencies, and also apply patches if they exist.
+- `composer install  --no-dev` will install updates, and will remove dev dependencies, and also apply patches if they exist.
+- `composer update` is supposed to get the latest available based on the [version constraints](https://getcomposer.org/doc/articles/versions.md#summary) in your composer.json file, and also apply patches if they exist.
+- `composer require "az-digital/az_quickstart:2.5.0" --update-no-dev` Will pin to a specific version of Quickstart without dev dependencies. You can update your site, incrementing the version number whenever you want to update, or use version constraints with `composer update --no-dev` to only update to a tagged version.
+
+Once your site's codebase is up to date, it is important to run database updates and distribution updates.
+
+**Important** Always create a backup before running database updates or importing distribution updates.
+
+Updating the database can be done via the command line:
+```
+drush updatedb
+```
+
+## Applying distribution configuration updates
+
+**Important** Always ensure your site is set on the correct strategy for importing distribution updates.
+For Quickstart, it is recommended to use the merge strategy when importing distribution updates, which can be set via drush, or within the Admin UI.
+
+It is advisable that you familiarize yourself with the functionality of the [Config Distro](https://www.drupal.org/project/config_distro) module to get the most out of Quickstart.
+
+```
+drush -y state:set config_sync.update_mode 1 --input-format=integer
+```
+Importing distribution updates can be done via the command line:
+```
+drush config-distro-update
+```
+
+# Making changes within Drupal
+# Adding custom modules
+# Adding contrib modules with Composer
+# Applying new minor releases
+
+# Overriding the Arizona Quickstart codebase
 
 In order to take advantage of the automated upstream updates for Quickstart 2, it is best to not override the az_quickstart installation profile source code, however, sometimes it has to be done.
 
