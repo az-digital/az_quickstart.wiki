@@ -1,8 +1,8 @@
-# Updating Quickstart
+## Updating Quickstart
 
 Currently, Arizona Digital supports the two most recent [minor releases of Arizona Quickstart](https://github.com/az-digital/az_quickstart/blob/main/RELEASES.md).
 
-## Applying updates
+### Applying updates
 
 - `composer install` will install updates and pull in dev dependencies, and also apply patches if they exist.
 - `composer install  --no-dev` will install updates, and will remove dev dependencies, and also apply patches if they exist.
@@ -18,7 +18,7 @@ Updating the database can be done via the command line:
 drush updatedb
 ```
 
-## Applying distribution configuration updates
+### Applying distribution configuration updates
 
 **Important** Always ensure your site is set on the correct strategy for importing distribution updates.
 For Quickstart, it is recommended to use the merge strategy when importing distribution updates, which can be set via drush, or within the Admin UI.
@@ -33,12 +33,12 @@ Importing distribution updates can be done via the command line:
 drush config-distro-update
 ```
 
-# Making changes within Drupal
-# Adding custom modules
-# Adding contrib modules with Composer
-# Applying new minor releases
+## Making changes within Drupal
+## Adding custom modules
+## Adding contrib modules with Composer
+## Applying new minor releases
 
-# Overriding the Arizona Quickstart codebase
+## Overriding the Arizona Quickstart codebase
 
 In order to take advantage of the automated upstream updates for Quickstart 2, it is best to not override the az_quickstart installation profile source code, however, sometimes it has to be done.
 
