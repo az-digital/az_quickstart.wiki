@@ -49,13 +49,14 @@ drush config-distro-update
 
 ## Applying new minor releases
 
+Quickstart minor releases (x.Y.z) contain new features and can also include disruptive changes so they should be applied to existing sites with care (see [documentation about different kinds of Quickstart releases](https://github.com/az-digital/az_quickstart/blob/main/RELEASES.md) for more information).
+
 * Check the [release notes](https://github.com/az-digital/az_quickstart/releases) for the minor release to see if any extra steps are needed when upgrading
 
 
 ## Adding custom modules
 
 * Consider using the [az-digital/azqs_module_project](https://github.com/az-digital/azqs_module_project) template as a starting point (especially for modules you anticipate using on multiple sites).
-
 
 ## Adding contrib modules with composer
 
