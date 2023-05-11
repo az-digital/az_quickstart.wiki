@@ -50,10 +50,13 @@ lando drupal config:export:single --module=az_core --remove-uuid --remove-config
 Notice that I am not adding the .yml file extension to the end of the configuration name. 
 
 
-Then you can just do 
+For new config, you can just do 
+```
+git status 
+```
+For existing config 
 ```
 git diff
 ```
-
 And you will see what has changed.  See `lando drupal config:export:single --help` for more information about this command.
 
