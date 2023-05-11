@@ -69,3 +69,11 @@ Sometimes you just can't figure out where the config you need is being set.  The
 Then export the config for the site you are working on with the change you need already configured and compare the two.
 
 Exporting an entire site's configuration can be done via the UI at `/admin/config/development/configuration/full/export`, or the via command line via `drush config-export`
+
+On a Mac, you can compare fairly easily using the CLI, or a GUI 
+CLI
+```
+diff -rq folder1 folder2
+```
+
+XCode comes with the Filemerge App, which can be used to compare directories, among other things.
