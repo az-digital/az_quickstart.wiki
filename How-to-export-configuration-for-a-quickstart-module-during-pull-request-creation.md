@@ -62,8 +62,8 @@ And you will see what has changed.  See `lando drupal config:export:single --hel
 
 
 
-## Finding config programmatically
+## Finding hidden configuration
 
-Sometimes you just can't figure out where the config you need is being set.  The fool-proof way of figuring this out is to install all modules you need on a separate fresh install of quickstart and export the entire site's configuration.
+Sometimes you just can't figure out where the config you need is being set.  The fool-proof way of figuring this out is to install all modules you need on a separate fresh install of Quickstart and export the entire site's configuration.
 
 Then export the config for the site you are working on with the change you need already configured and compare the two.
