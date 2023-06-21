@@ -2,7 +2,7 @@ If this guide is confusing, or you have additional questions after reading it an
 
 
 ## Preparing your server
-Note: Quickstart 2 upstream users on Pantheon can ignore the rest of this, as
+Note: Quickstart 2 upstream users on Pantheon can ignore this section, as
 the upstream should take care of everything that is required.
 
 (Database server requirements)[https://www.drupal.org/docs/getting-started/system-requirements/database-server-requirements]
