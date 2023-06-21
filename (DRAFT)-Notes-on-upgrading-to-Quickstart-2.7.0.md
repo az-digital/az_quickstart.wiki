@@ -24,10 +24,13 @@ Quickstart, or custom patches, you can ignore this.
 - Ensure all of the custom modules you are using are Drupal 10 compatible.
 - Ensure all of the contrib modules you are using are Drupal 10 compatible.
 - Ensure you aren't applying any Quickstart patches that conflict the 2.7
-- If you are using the entity_browser drupal contrib module, for anything other than az_digital_asset_library, make sure you include it in your site specific composer.json. (it was removed from Quickstart)
+- If you are using the [entity_browser](https://www.drupal.org/project/entity_browser) drupal contrib module, for anything other than az_digital_asset_library, make sure you include it in your site specific composer.json. (it was removed from Quickstart)
 - If your site already has any of the following modules installed prior to updating to 2.7 be sure to remove them from composer.json and/or codebase before updating your site to 2.7. 
 - Ensure that you don't have any patches for contrib modules that conflict with
   the Drupal 10 compatible versions of them after updating.
+  - `media_entity_file_replace`
+  - `asset_injector`
+  - `flag`
 
 ## Updating the Quickstart version.
 If your site's codebase is running Quickstart 2.6.7 or later, you should be able
