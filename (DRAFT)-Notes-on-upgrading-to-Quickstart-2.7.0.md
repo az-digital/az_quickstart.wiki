@@ -1,3 +1,6 @@
+If this guide is confusing, or you have additional questions after reading it and following along, be sure to ask questions in the arizona-digital support channel. Meta: https://github.com/az-digital/az_quickstart/issues/2331
+
+
 ## Preparing your server
 Note: Quickstart 2 upstream users on Pantheon can ignore the rest of this, as
 the upstream should take care of everything that is required.
