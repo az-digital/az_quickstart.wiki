@@ -1,4 +1,4 @@
-If this guide is confusing, or you have additional questions after reading it and following along, be sure to ask questions in the arizona-digital support channel. Meta: https://github.com/az-digital/az_quickstart/issues/2331
+If this guide is confusing, or you have additional questions after reading it and following along, be sure to ask questions in the [#azdigital-support](https://uarizona.slack.com/archives/C0SAW6H4J)Slack channel. 
 
 
 ## Preparing your server
