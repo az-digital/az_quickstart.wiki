@@ -14,7 +14,9 @@ https://www.drupal.org/docs/getting-started/system-requirements
 ## Preparing your site codebase
 
 Important: Every site that you plan on upgrading to 2.7.x should first be
-updated to use the latest 2.6.x version of quickstart.
+updated to use the latest 2.6.x version of Quickstart.
+ Update your Quickstart project template's (AKA scaffolding template or composer project template) composer.json file,  to match[az-quickstart-scaffolding](https://github.com/az-digital/az-quickstart-scaffolding))'s composer.json file
+- https://github.com/az-digital/az-quickstart-scaffolding/commit/43ef78d5b0d106a18dfe3a5571ee55c40e00f16a#diff-d2ab9925cad7eac58e0ff4cc0d251a937ecf49e4b6bf57f8b95aab76648a9d34
 
 **Note:** if you aren't using any custom modules, contrib modules not included in
 Quickstart, or custom patches, you can ignore this.
@@ -22,7 +24,7 @@ Quickstart, or custom patches, you can ignore this.
 - Ensure all of the custom modules you are using are Drupal 10 compatible.
 - Ensure all of the contrib modules you are using are Drupal 10 compatible.
 - Ensure you aren't applying any quickstart patches that conflict the 2.7
-- If you are using the entity_browser drupal contrib module, for anything other than az_digital_asset_library, make sure you include it in your site specific composer.json (Quickstart project template probably derived from the [az-quickstart-scaffolding](https://github.com/az-digital/az-quickstart-scaffolding)) composer.json file. (it was removed from Quickstart)
+- If you are using the entity_browser drupal contrib module, for anything other than az_digital_asset_library, make sure you include it in your site specific composer.json. (it was removed from Quickstart)
 - If your site already has any of the following modules installed prior to updating to 2.7 be sure to remove them from composer.json and/or codebase before updating your site to 2.7. 
 - Ensure that you don't have any patches for contrib modules that conflict with
   the Drupal 10 compatible versions of them after updating.
