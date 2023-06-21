@@ -15,7 +15,7 @@ https://www.drupal.org/docs/getting-started/system-requirements
 
 Important: Every site that you plan on upgrading to 2.7.x should first be
 updated to use the latest 2.6.x version of Quickstart.
- Update your Quickstart project template's (AKA scaffolding template or composer project template) composer.json file,  to match[az-quickstart-scaffolding](https://github.com/az-digital/az-quickstart-scaffolding))'s composer.json file
+ Update your Quickstart project template's (AKA scaffolding template or composer project template) composer.json file,  to match the [az-quickstart-scaffolding](https://github.com/az-digital/az-quickstart-scaffolding/blob/main/composer.json)'s composer.json file
 
 **Note:** if you aren't using any custom modules, contrib modules not included in
 Quickstart, or custom patches, you can ignore this.
