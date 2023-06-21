@@ -5,8 +5,8 @@ If this guide is confusing, or you have additional questions after reading it an
 Note: Quickstart 2 upstream users on Pantheon can ignore this section, as
 the upstream should take care of everything that is required.
 
-[Database server requirements](https://www.drupal.org/docs/getting-started/system-requirements/database-server-requirements)
-PHP version should be 8.1
+- [Database server requirements](https://www.drupal.org/docs/getting-started/system-requirements/database-server-requirements)
+- PHP version should be 8.1
 
 You can also review the following documentation for Drupal requirements:
 https://www.drupal.org/docs/getting-started/system-requirements
