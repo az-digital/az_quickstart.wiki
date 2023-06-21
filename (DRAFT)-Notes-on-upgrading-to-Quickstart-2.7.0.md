@@ -1,4 +1,4 @@
-If this guide is confusing, or you have additional questions after reading it and following along, be sure to ask questions in the [#azdigital-support](https://uarizona.slack.com/archives/C0SAW6H4J) Slack channel.
+If this guide is confusing, or you have additional questions after reading it and following along, be sure to ask questions in the [#azdigital-support](https://uarizona.slack.com/archives/C0SAW6H4J) Slack channel. 
 
 
 ## Preparing your server
@@ -12,8 +12,11 @@ You can also review the following documentation for Drupal requirements:
 https://www.drupal.org/docs/getting-started/system-requirements
 
 ## Preparing your site codebase
+
 **Important:** Every site that you plan on upgrading to 2.7.x should first be
 updated to use the latest 2.6.x version of Quickstart.
+
+ Update your Quickstart project template's (AKA scaffolding template or composer project template) composer.json file,  to match the [az-quickstart-scaffolding](https://github.com/az-digital/az-quickstart-scaffolding/blob/main/composer.json)'s composer.json file
 
 **Note:** if you aren't using any custom modules, contrib modules not included in
 Quickstart, or custom patches, you can ignore this.
@@ -21,7 +24,8 @@ Quickstart, or custom patches, you can ignore this.
 - Ensure all of the custom modules you are using are Drupal 10 compatible.
 - Ensure all of the contrib modules you are using are Drupal 10 compatible.
 - Ensure you aren't applying any Quickstart patches that conflict the 2.7
-update.
+- If you are using the entity_browser drupal contrib module, for anything other than az_digital_asset_library, make sure you include it in your site specific composer.json. (it was removed from Quickstart)
+- If your site already has any of the following modules installed prior to updating to 2.7 be sure to remove them from composer.json and/or codebase before updating your site to 2.7. 
 - Ensure that you don't have any patches for contrib modules that conflict with
   the Drupal 10 compatible versions of them after updating.
 
