@@ -52,9 +52,6 @@ compser update -W
 
 ## Running updates after updating the Quickstart version.
 
-Note: Quickstart 2 upstream users on Pantheon can ignore the rest of this, as
-the upstream should take care of everything that is required.
-
 Swapping out the codebase:
 
 Run these commands in the following order to ensure everything updates correctly
