@@ -5,17 +5,18 @@
 3. Update the [`az-digital/az_quickstart` composer.json requirement](https://github.com/az-digital/az-quickstart-scaffolding/blob/1aa92f696695135ce20f9b5ae96ec64f11d4e95a/composer.json#L30) in the `main` branch of the `az-digital/az_quickstart_scaffolding` repo to use new Quickstart dev-main branch alias (e.g. `~2.4`).
 
 4. Update all default/fallback branch references in CI and local development tool config files in the new release branch of the `az-digital/az_quickstart` repo to use the new release branch (e.g. `2.3.x`).  Example references include:
-    * https://github.com/az-digital/az_quickstart/blob/2.2.8/.ddev/commands/web/install#L8
-    * https://github.com/az-digital/az_quickstart/blob/2.2.8/.github/workflows/security.yml#L24
-    * https://github.com/az-digital/az_quickstart/blob/2.2.8/.github/workflows/security.yml#L63
-    * https://github.com/az-digital/az_quickstart/blob/2.2.8/.lando.yml#L43
-    * https://github.com/az-digital/az_quickstart/blob/2.2.8/.probo.yaml#L12
+    * https://github.com/az-digital/az_quickstart/blob/2.7.x/.ddev/commands/web/install#L8
+    * https://github.com/az-digital/az_quickstart/blob/2.7.x/.github/workflows/security.yml#L24
+    * https://github.com/az-digital/az_quickstart/blob/2.7.x/.github/workflows/security.yml#L63
+    * https://github.com/az-digital/az_quickstart/blob/2.7.x/.github/workflows/create-release.yml#L52
+    * https://github.com/az-digital/az_quickstart/blob/2.7.x/.lando.yml#L43
+    * https://github.com/az-digital/az_quickstart/blob/2.7.x/.probo.yaml#L12
 
 5. Update all default/fallback branch references in CI and local development tool config files in the new release branch of the `az-digital/az-quickstart-scaffolding` repo to use the new release branch (e.g. `2.3.x`).  Example references include:
-    * https://github.com/az-digital/az-quickstart-scaffolding/blob/2.2.x/quickstart_branch.sh#L6
-    * https://github.com/az-digital/az-quickstart-scaffolding/blob/2.2.x/.lando.yml#L28
-    * https://github.com/az-digital/az-quickstart-scaffolding/blob/2.2.x/.lando.yml#L50
-    * https://github.com/az-digital/az-quickstart-scaffolding/blob/2.2.x/.probo.yaml#L7
+    * https://github.com/az-digital/az-quickstart-scaffolding/blob/2.7.x/quickstart_branch.sh#L6
+    * https://github.com/az-digital/az-quickstart-scaffolding/blob/2.7.x/.lando.yml#L28
+    * https://github.com/az-digital/az-quickstart-scaffolding/blob/2.7.x/.lando.yml#L50
+    * https://github.com/az-digital/az-quickstart-scaffolding/blob/2.7.x/.probo.yaml#L7
 
 6. Create initial release (e.g. `2.3.0-alpha1`, `2.3.0-rc1`, `2.3.0`).
 
