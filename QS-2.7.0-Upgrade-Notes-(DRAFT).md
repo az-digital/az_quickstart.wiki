@@ -31,6 +31,22 @@ Quickstart, or custom patches, you can ignore this.
 - Ensure that you don't have any patches for contrib modules that conflict with
   the Drupal 10 compatible versions of them after updating.
 
+
+## Updating custom modules to be Drupal 10 compatible.
+If you have custom modules installed on your site and you would like to make sure that they don't break your composer build, try the following steps.
+1. In your custom module's composer.json file, update any dependencies to a Drupal 10 compatible version.
+2. In your custom module's composer.json file, allow Drupal 10
+```
+  "require": {
+    "drupal/core": "^9 || ^10"
+  }
+```
+3. In your custom module's `.info.yml` file, allow Drupal 10
+```
+core_version_requirement: ^9 || ^10
+```
+At this point composer will at least allow you to build the codebase with your custom module.
+
 ## Updating the Quickstart version.
 
 Note: Quickstart 2 upstream users on Pantheon can ignore this section, as
