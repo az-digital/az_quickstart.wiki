@@ -126,6 +126,7 @@ composer update -W
 ```
 If composer update works, **delete** the lock file and commit.
 ```
+rm composer.lock
 git add composer.json
 git add composer.lock
 git commit -m "Updating to Quickstart version 2.7.0-rc3"
