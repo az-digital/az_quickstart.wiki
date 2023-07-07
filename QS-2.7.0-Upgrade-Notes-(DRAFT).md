@@ -123,7 +123,7 @@ git pull -Xtheirs https://github.com/az-digital/az-quickstart-pantheon.git 2.7.0
 Test that your site's codebase will build with composer. 
 
 If `composer update` gives you an error, here are some possible culprits within your site specific `composer.json`:
-Go back to the[preparing your site codebase](#preparing-your-site-codebase) step.
+Go back to the [preparing your site codebase](#preparing-your-site-codebase) step.
 
 1. A contrib module is not Drupal 10 compatible.
 2. A custom module is not Drupal 10 compatible.
