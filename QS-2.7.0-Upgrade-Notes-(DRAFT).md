@@ -96,7 +96,7 @@ drush vdis az_taxonomy
 
 Or disable it from within the admin UI.
 
-## Testing with a pre-release version of 2.7.0 on Pantheon, or just before 2.7.0 is in the Pantheon upstream.
+## Testing with a pre-release version of 2.7.0 on Pantheon before it is available in the Pantheon dashboard.
 
 Since the Quickstart upstream only allows 1 new version at a time within the UI, Campus Web Services is opting to hold off on updating the upstream with 2.7.0 until the majority of sites are already running 2.6.8. 
 
