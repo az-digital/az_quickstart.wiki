@@ -98,7 +98,7 @@ Or disable it from within the admin UI.
 
 ## Testing with a pre-release version of 2.7.0 on Pantheon before it is available in the Pantheon dashboard.
 
-Since the Quickstart upstream only allows 1 new version at a time within the UI, Campus Web Services is opting to hold off on updating the upstream with 2.7.0 until the majority of sites are already running 2.6.8. 
+Since the Pantheon Dashboard only allows updating to the latest version of your site's upstream, Campus Web Services is opting to hold off on updating the upstream with 2.7.0 until the majority of sites are already running 2.6.8. 
 
 Some sites may want to forge ahead and get into Drupal 10 sooner, or test their sites in Quickstart 2.7.0 before it officially drops on Pantheon.
 
