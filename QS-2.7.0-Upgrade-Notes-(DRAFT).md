@@ -1,6 +1,5 @@
 If this guide is confusing, or you have additional questions after reading it and following along, be sure to ask questions in the [#azdigital-support](https://uarizona.slack.com/archives/C0SAW6H4J) Slack channel. 
 
-
 ## Preparing your server
 Note: Quickstart 2 upstream users on Pantheon can ignore this section, as
 the upstream should take care of everything that is required.
@@ -33,6 +32,10 @@ Quickstart, or custom patches, you can ignore this.
   the Drupal 10 compatible versions of them after updating.
 
 ## Updating the Quickstart version.
+
+Note: Quickstart 2 upstream users on Pantheon can ignore this section, as
+the upstream should take care of everything that is required.
+
 If your site's codebase is running Quickstart 2.6.7 or later, you should be able
 to run the following commands via composer in order to update Quickstart.
 
@@ -92,3 +95,41 @@ drush vdis az_taxonomy
 ```
 
 Or disable it from within the admin UI.
+
+## Testing with a pre-release version of 2.7.0 on Pantheon, or just before 2.7.0 is in the Pantheon upstream.
+
+Since the Quickstart upstream only allows 1 new version at a time within the UI, Campus Web Services is opting to hold off on updating the upstream with 2.7.0 until the majority of sites are already running 2.6.8. 
+
+Some sites may want to forge ahead and get into Drupal 10 sooner, or test their sites in Quickstart 2.7.0 before it officially drops on Pantheon.
+
+If this is you, here's how.
+
+Clone your site's code base using terminus and git.
+```
+$(terminus connection:info <your-site-name>.dev --field="Git Command")
+```
+Change directory into the newly downloaded repo folder
+```
+cd <your-site-name
+```
+Check out a new branch for safety
+```
+git checkout -b d10-ready
+```
+Pull the upstream branch for 2.7.0 into your repo ([you must check that it exists here](https://github.com/az-digital/az-quickstart-pantheon/branches))
+```
+git pull -Xtheirs https://github.com/az-digital/az-quickstart-pantheon.git 2.7.0-rc3 --ff
+```
+Test that your site's codebase will build with composer.
+```
+composer update -W 
+```
+If composer update works, **delete** the lock file and commit.
+```
+git add composer.json
+git add composer.lock
+git commit -m "Updating to Quickstart version 2.7.0-rc3"
+git push --set-upstream d10-ready
+```
+
+Now you have some options. Create a multi-dev and update the site from live, or merge into master if you are sure.  You can also test all of this locally with Lando if you want.
