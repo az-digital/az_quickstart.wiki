@@ -121,13 +121,15 @@ Pull the upstream branch for 2.7.0 into your repo ([you must check that it exist
 git pull -Xtheirs https://github.com/az-digital/az-quickstart-pantheon.git 2.7.0-rc3 --ff
 ```
 Test that your site's codebase will build with composer. 
+
+Go back to [Preparing your site codebase](https://github.com/az-digital/az_quickstart/wiki/QS-2.7.0-Upgrade-Notes-(DRAFT)#preparing-your-site-codebase)
+
 If `composer update` gives you an error, here are some possible culprits within your site specific `composer.json`:
 1. A contrib module is not Drupal 10 compatible.
 2. A custom module is not Drupal 10 compatible.
 3. A patch no longer applies.
 4. You have a contrib module that Quickstart now manages.
 
-Go back to https://github.com/az-digital/az_quickstart/wiki/QS-2.7.0-Upgrade-Notes-(DRAFT)#preparing-your-site-codebase
 
 ```
 composer update -W 
