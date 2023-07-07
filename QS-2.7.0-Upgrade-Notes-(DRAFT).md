@@ -126,7 +126,6 @@ If `composer update` gives you an error, here are some possible culprits within 
 2. A custom module is not Drupal 10 compatible.
 3. A patch no longer applies.
 4. You have a contrib module that Quickstart now manages.
-5. The possibilities are endless really.
 
 ```
 composer update -W 
