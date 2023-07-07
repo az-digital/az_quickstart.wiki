@@ -134,7 +134,7 @@ git checkout -b d10-ready
 ```
 Pull the upstream branch for 2.7.0 into your repo ([you must check that it exists here](https://github.com/az-digital/az-quickstart-pantheon/branches))
 ```
-git pull -Xtheirs https://github.com/az-digital/az-quickstart-pantheon.git 2.7.0-rc3 --ff
+git pull -Xtheirs https://github.com/az-digital/az-quickstart-pantheon.git 2.7.0 --ff
 ```
 Test that your site's codebase will build with composer. 
 
@@ -155,7 +155,7 @@ If composer update works, **delete** the lock file and commit.
 rm composer.lock
 git add composer.json
 git add composer.lock
-git commit -m "Updating to Quickstart version 2.7.0-rc3"
+git commit -m "Updating to Quickstart version 2.7.0"
 git push --set-upstream d10-ready
 ```
 
