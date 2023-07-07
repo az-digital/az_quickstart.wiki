@@ -145,4 +145,4 @@ git push --set-upstream d10-ready
 
 Now you have some options. Create a multi-dev and update the site from live, or merge into master if you are sure.  You can also test all of this locally with Lando if you want.
 
-Once your code base is up to date, you can now update your database using the steps outlined in https://github.com/az-digital/az_quickstart/wiki/QS-2.7.0-Upgrade-Notes-(DRAFT)#running-updates-after-updating-the-quickstart-version
+Once your code base is up to date, you can now update your database using the steps outlined in the [running updates after updating the Quickstart version](#running-updates-after-updating-the-quickstart-version) step.
