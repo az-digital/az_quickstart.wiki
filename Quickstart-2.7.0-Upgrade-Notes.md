@@ -45,6 +45,8 @@ If you have custom modules installed on your site and you would like to make sur
 ```
 core_version_requirement: ^9 || ^10
 ```
+See [this example](https://github.com/az-digital/az_google_cse/pull/3/files) of a pull request for a custom module in order to make it Drupal 10 compatible.
+
 At this point composer will at least allow you to build the codebase with your custom module.
 
 ## Updating the Quickstart version.
