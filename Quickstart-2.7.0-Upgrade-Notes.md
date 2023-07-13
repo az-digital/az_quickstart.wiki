@@ -134,7 +134,7 @@ Check out a new branch for safety
 ```
 git checkout -b d10-ready
 ```
-Pull the upstream branch for 2.7.0 into your repo ([you must check that it exists here](https://github.com/az-digital/az-quickstart-pantheon/branches))
+Pull the upstream branch that you want to test your site on into your repo ([you must check that it exists here](https://github.com/az-digital/az-quickstart-pantheon/branches))
 
 **Note:** Now that Quickstart 2.7.0 is available in the pantheon upstream, you can pull in the master branch.
 ```
