@@ -135,9 +135,16 @@ Check out a new branch for safety
 git checkout -b d10-ready
 ```
 Pull the upstream branch for 2.7.0 into your repo ([you must check that it exists here](https://github.com/az-digital/az-quickstart-pantheon/branches))
+
+**Note:** Now that Quickstart 2.7.0 is available in the pantheon upstream, you can pull in the master branch.
+```
+git pull -Xtheirs https://github.com/az-digital/az-quickstart-pantheon.git master --ff
+```
+**Note:** This works, but is now outdated.
 ```
 git pull -Xtheirs https://github.com/az-digital/az-quickstart-pantheon.git 2.7.0 --ff
 ```
+
 Test that your site's codebase will build with composer. 
 
 If `composer update` gives you an error, here are some possible culprits within your site specific `composer.json`:
