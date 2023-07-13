@@ -140,10 +140,6 @@ Pull the upstream branch for 2.7.0 into your repo ([you must check that it exist
 ```
 git pull -Xtheirs https://github.com/az-digital/az-quickstart-pantheon.git master --ff
 ```
-**Note:** This works, but is now outdated.
-```
-git pull -Xtheirs https://github.com/az-digital/az-quickstart-pantheon.git 2.7.0 --ff
-```
 
 Test that your site's codebase will build with composer. 
 
