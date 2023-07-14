@@ -45,6 +45,7 @@ From within your downloaded copy of Quickstart where you installed Quickstart.
 For example you can export a view into az_core into the config/install folder like this via the CLI.
 
 **Note**: With the upgrade to Drupal 10, the following command will no longer work because Drupal Console was removed.
+See https://github.com/drush-ops/drush/issues/5621
 ```
 lando drupal config:export:single --module=az_core --remove-uuid --remove-config-hash -n --name=views.view.az_newsletter
 ```
