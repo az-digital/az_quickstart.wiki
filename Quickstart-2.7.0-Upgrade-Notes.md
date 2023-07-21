@@ -19,7 +19,7 @@ updated to use the latest 2.6.x version of Quickstart.
 
 **Note:** if you aren't using any custom modules, contrib modules not included in
 Quickstart, or custom patches, you can ignore this.
-
+- [Remove or replace modules removed from Drupal Core in version 10](https://www.drupal.org/docs/core-modules-and-themes/deprecated-and-obsolete). 
 - Ensure all of the custom modules you are using are Drupal 10 compatible.
 - Ensure all of the contrib modules you are using are Drupal 10 compatible.
 - Ensure you aren't applying any Quickstart patches that conflict the 2.7
