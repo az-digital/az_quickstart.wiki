@@ -30,7 +30,7 @@ Quickstart, or custom patches, you can ignore this.
   - `flag`
 - Ensure that you don't have any patches for contrib modules that conflict with
   the Drupal 10 compatible versions of them after updating.
-
+- If you are using a configuration management workflow, be sure to re-export config after making changes.
 
 ## Updating custom modules to be Drupal 10 compatible.
 If you have custom modules installed on your site and you would like to make sure that they don't break your composer build, try the following steps.
