@@ -79,8 +79,7 @@ Run these commands in the following order to ensure everything updates correctly
 ```
 drush cache-rebuild
 drush updb -y
-drush -y state:set config_sync.update_mode 1 --input-format=integer
-drush cd-update -y
+drush config-distro-update --update-mode=1
 drush -y az-core-config-add-permissions
 ```
 
