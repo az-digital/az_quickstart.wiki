@@ -39,12 +39,14 @@ For Quickstart, it is recommended to use the merge strategy when importing distr
 
 It is advisable that you familiarize yourself with the functionality of the [Config Distro](https://www.drupal.org/project/config_distro) module to get the most out of Quickstart.
 
-```
-drush -y state:set config_sync.update_mode 1 --input-format=integer
-```
 Importing distribution updates can be done via the command line:
 ```
-drush config-distro-update
+drush config-distro-update --update-mode=1
+```
+If you are updating to a version of Quickstart less than 2.7.x you will need to first make sure that your config_sync update mode is set to merge mode.
+
+```
+drush -y state:set config_sync.update_mode 1 --input-format=integer
 ```
 
 ## Applying new minor releases
