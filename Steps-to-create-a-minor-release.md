@@ -1,10 +1,11 @@
 **Note**: Before beginning the process of creating a release, please ensure the following has been done:
 
-1. Any pull requests against the main branch for `az_quickstart`, and `az-quickstart-scaffolding`, that should also be included in a release branch, are merged.
+1. Update recommended version numbers in README files:
+    * https://github.com/az-digital/az-quickstart-scaffolding/blob/main/README.md?plain=1#L17
+    * https://github.com/az-digital/az-quickstart-scaffolding/blob/main/README.md?plain=1#L32
 
-2. Update recommended version numbers in README files:
-    * https://github.com/az-digital/az-quickstart-scaffolding/blob/2.7.x/README.md?plain=1#L17
-    * https://github.com/az-digital/az-quickstart-scaffolding/blob/2.7.x/README.md?plain=1#L32
+2. Any pull requests against the main branch for `az_quickstart`, and `az-quickstart-scaffolding`, that should also be included in a release branch, are merged.
+
 
 3. Create the new minor release branch (e.g. `2.3.x`) from `main` in both the `az-digital/az_quickstart` and `az-digital/az-quickstart-scaffolding` repos.
 
