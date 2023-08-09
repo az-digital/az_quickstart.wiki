@@ -1,6 +1,4 @@
-**Note**: Before beginning the process of creating a release, please ensure the following has been done:
-
-1. Update recommended version numbers in README files:
+1. Update recommended version numbers in README files via a pull request against `main`:
     * https://github.com/az-digital/az-quickstart-scaffolding/blob/main/README.md?plain=1#L17
     * https://github.com/az-digital/az-quickstart-scaffolding/blob/main/README.md?plain=1#L32
 
