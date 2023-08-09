@@ -1,4 +1,4 @@
-1. Update recommended version numbers in README files via a pull request against `main`:
+1. Update recommended version numbers in README files via a pull request against `main` (i.e. Change existing latest supported minor version to new latest supported version that you are in the process of releasing.):
     * https://github.com/az-digital/az-quickstart-scaffolding/blob/main/README.md?plain=1#L17
     * https://github.com/az-digital/az-quickstart-scaffolding/blob/main/README.md?plain=1#L32
 
