@@ -1,3 +1,12 @@
+Note: Before beginning the process of creating a release, please ensure the following has been done:
+
+Any pull requests against the main branch for `az_quickstart`, and `az-quickstart-scaffolding`, that should also be included in a release branch, are merged.
+
+Examples include:
+Version number updates in README files like:
+    * https://github.com/az-digital/az-quickstart-scaffolding/blob/2.7.x/README.md?plain=1#L17
+    * https://github.com/az-digital/az-quickstart-scaffolding/blob/2.7.x/README.md?plain=1#L32
+
 1. Create the new minor release branch (e.g. `2.3.x`) from `main` in both the `az-digital/az_quickstart` and `az-digital/az-quickstart-scaffolding` repos.
 
 2. Update the [composer branch alias for `dev-main`](https://github.com/az-digital/az_quickstart/blob/2.2.8/composer.json#L110) in the `az-digital/az_quickstart` repo to be the _next_ minor release (e.g. `2.4.x-dev`).  This change needs to be made in the `main` branch _and_ all release branches (i.e. `2.0.x`, `2.1.x`, `2.2.x`, etc).
