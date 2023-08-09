@@ -1,4 +1,4 @@
-Note: Before beginning the process of creating a release, please ensure the following has been done:
+**Note**: Before beginning the process of creating a release, please ensure the following has been done:
 
 Any pull requests against the main branch for `az_quickstart`, and `az-quickstart-scaffolding`, that should also be included in a release branch, are merged.
 
