@@ -31,7 +31,7 @@
 
 10. In the `az-digital/az-quickstart-pantheon repository`, create a new branch for the next minor release (e.g. `2.9.0`).
 > Note: this new branch serves several functions:
-> It allows the maintainers of the upstream to consolidate all non-essential additions.
-> It creates a target for our repository dispatch Github action to create pull requests against.
-> It streamlines the update process for site owners by enabling less frequent updates.
+> 1. It allows the maintainers of the upstream to consolidate all non-essential additions.
+> 2. It creates a target for our repository dispatch Github action to create pull requests against.
+> 3. It streamlines the update process for site owners by enabling less frequent updates.
 
