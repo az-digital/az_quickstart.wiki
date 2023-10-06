@@ -8,3 +8,12 @@ Possibly, just wait for the PR created in step 3.
 
 3. Run the [Prepare repository for new minor release](https://github.com/az-digital/az_quickstart/actions/workflows/prepare-for-minor-release.yml) GitHub action on the main branch, with the new release branch name as the input. Example 2.8.x
 
+4. Create initial release (e.g. `2.3.0-alpha1`, `2.3.0-rc1`, `2.3.0`).
+
+5. Ensure GitHub branch protection rules are enabled for the new release branch (e.g. `2.3.x`) for both the `az-digital/az_quickstart` and `az-digital/az-quickstart-scaffolding` repos.
+
+6. In the `az-digital/az-quickstart-pantheon` repository, create a new branch for the next minor release (e.g. `2.9.0`).
+> Note: this new branch serves several functions:
+> 1. It allows the maintainers of the upstream to consolidate all non-essential additions.
+> 2. It creates a target for our repository dispatch Github action to create pull requests against.
+> 3. It streamlines the update process for site owners by enabling less frequent updates.
