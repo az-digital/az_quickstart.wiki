@@ -49,6 +49,14 @@ If you are updating to a version of Quickstart less than 2.7.x you will need to 
 drush -y state:set config_sync.update_mode 1 --input-format=integer
 ```
 
+## Ensure your site has the latest permissions updates
+
+Arizona Digital routinely audits permissions that ship with Arizona Quickstart, and updates the included roles when necessary, you can apply upstream permissions changes by running the following command.
+
+```
+drush -y az-core-config-add-permissions
+```
+
 ## Applying new minor releases
 
 Quickstart minor releases (x.Y.z) contain new features and can also include disruptive changes so they should be applied to existing sites with care (see [documentation about different kinds of Quickstart releases](https://github.com/az-digital/az_quickstart/blob/main/RELEASES.md) for more information).
