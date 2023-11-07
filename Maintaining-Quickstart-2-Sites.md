@@ -49,7 +49,7 @@ If you are updating to a version of Quickstart less than 2.7.x you will need to 
 drush -y state:set config_sync.update_mode 1 --input-format=integer
 ```
 
-## Ensure your site has the latest permissions updates
+### Ensure your site has the latest permissions updates
 
 Arizona Digital routinely audits permissions that ship with Arizona Quickstart, and updates the included roles when necessary, you can apply upstream permissions changes by running the following command.
 
