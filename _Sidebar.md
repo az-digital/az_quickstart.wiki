@@ -7,6 +7,5 @@
 	* [Quickstart 2.11.0 Upgrade Notes](./Quickstart-2.11.0-Upgrade-Notes)
 	* [Quickstart 2.7.0 Upgrade Notes](./Quickstart-2.7.0-Upgrade-Notes)
 * [Maintaining Quickstart 2 Sites](./Maintaining-Quickstart-2-Sites)
----
 * [Collaborative custom module development workflow for a Drupal 8 9 10 composer managed site. (Pantheon) (Private Repositories)](./Collaborative-custom-module-development-workflow-for-a-Drupal-8-9-10-composer-managed-site.-(Pantheon)-(Private-Repositories))
 * [How to export configuration for a quickstart module during pull request creation](./How-to-export-configuration-for-a-quickstart-module-during-pull-request-creation)
