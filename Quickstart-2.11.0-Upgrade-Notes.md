@@ -83,7 +83,7 @@ az-digital/az_quickstart.
 
 After that is done, simply run
 ```
-compser update -W
+composer update -W
 ```
 
 ## Running updates after updating the Quickstart version.
