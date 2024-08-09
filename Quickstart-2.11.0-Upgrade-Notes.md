@@ -2,7 +2,7 @@ If this guide is confusing, or you have additional questions after reading it an
 
 ## About
 Quickstart `2.11.0` ships with [Drupal Core version 10.3.1](https://www.drupal.org/project/drupal/releases/10.3.1).
-Be sure to also read the more detailed release notes for Drupal Core minor release 10.3.0 as well.
+Be sure to also read the more detailed [release notes](https://www.drupal.org/project/drupal/releases/10.3.0) for Drupal Core minor release [10.3.0](https://www.drupal.org/blog/drupal-10-3-0 as well.
 
 
 ## Preparing your server
