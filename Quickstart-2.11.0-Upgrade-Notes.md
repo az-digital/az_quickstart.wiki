@@ -98,7 +98,7 @@ drush -y az-core-config-add-permissions
 
 ## Additional Notes
 
-**Redundant permissions have been removed from the 'Content Administrator' role that are also available in the 'Content Editor' role.** Typically users with the 'Content Administrator' role should also have the 'Content Editor' role. Quickstart roles are meant to be additive. Sites created prior to 2.11.0 will still have the redundant permissions in the 'Content Administrator' role and won't match sites created after 2.11.0 unless the role is reset manually. 
+**Redundant permissions have been removed from the 'Content Administrator' role that are also available in the 'Content Editor' role.** Typically users with the 'Content Administrator' role should also have the 'Content Editor' role. [Quickstart roles are meant to be additive](https://quickstart.arizona.edu/site-admin/managing-users). Sites created prior to 2.11.0 will still have the redundant permissions in the 'Content Administrator' role and won't match sites created after 2.11.0 unless the role is reset manually. 
 
 [Learn about managing users in Quickstart](https://quickstart.arizona.edu/site-admin/managing-users)
 
