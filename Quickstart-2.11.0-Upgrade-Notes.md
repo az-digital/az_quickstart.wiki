@@ -75,7 +75,7 @@ composer require "az-digital/az_quickstart: 2.11.0"
 ```
 
 If that doesn't work, you should be able to update the Quickstart version by
-editing your composer.json file to use the `2.7.0` version of
+editing your composer.json file to use the `2.11.0` version of
 az-digital/az_quickstart.
 
 After that is done, simply run
@@ -96,32 +96,10 @@ drush -y az-core-config-add-permissions
 ## Useful resources
 
 - [Upgrade status contrib module](https://www.drupal.org/project/upgrade_status)
-  - Provides reports with information about D10 compatibility of modules in a site codebase
-  - Has functionality for scanning custom modules for D10 compatibility
+  - Provides reports with information about D11 compatibility of modules in a site codebase
+  - Has functionality for scanning custom modules for D11 compatibility
   - Included as a `require-dev` dependency in our [Quickstart Scaffolding](https://github.com/az-digital/az-quickstart-scaffolding) composer project template repository
-- Matt Glaman's [composer-drupal-lenient](https://github.com/mglaman/composer-drupal-lenient) composer plugin
-  - Provides a way to use Drupal modules that only need patches to their .info .yml files
-  - **Note:** This plugin only works for `composer update` operations, not `composer install` (i.e. a `composer.lock` file must already exist) unless the plugin is installed globally
 
-
-## Additional gotchas
-
-- If you are using a custom page template you will need to update it to use the
-region empty checks included in Quickstart 2.7.0
-https://github.com/az-digital/az_quickstart/blob/main/themes/custom/az_barrio/templates/layout/page.html.twig#L203
-
-- If you are using a custom menu block template, you will need to update it to use
-the content['#items'] empty check.
-https://github.com/az-digital/az_quickstart/pull/2500/files#diff-e5a96f60e2b415a56b5472b231ba75377f6f4d7350c49cffde2c6c1038837218R48-R52
-
-- If you have overridden your taxonomy term view pages previously, before
-updating, you will see that the Quickstart update will override that, if you
-want your changes back, you can disable the Quickstart change
-```
-drush vdis az_taxonomy
-```
-
-Or disable it from within the admin UI.
 
 ## Testing with a pre-release version of 2.11.0 on Pantheon before it is available in the Pantheon dashboard.
 
