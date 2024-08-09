@@ -1,0 +1,29 @@
+{
+  "menu": {
+    "item": "{{#levelRepeat}}  {{/levelRepeat}}* [{{{title}}}]({{{link}}})\n",
+    "category": "{{#levelRepeat}}  {{/levelRepeat}}* {{#link}}[{{{title}}}]({{{link}}}){{/link}}{{^link}}{{{title}}}{{/link}}\n{{{subitems}}}",
+    "category-1": "bar)\n\n{{{subitems}}}\n[![npm module\\](https://rawgit.com/wiki/adriantanasa/github-wiki-sidebar/images/github-wiki-sidebar.svg)](https://www.npmjs.com/package/github-wiki-side"
+  },
+  "rules": {
+    "exclude": [],
+    "order": [
+      "A-Guide-to-Creating-Releases.md",
+      "Arizona-Digital-Meetings.md",
+      "Collaborative-custom-module-development-workflow-for-a-Drupal-8-9-10-composer-managed-site.-(Pantheon)-(Private-Repositories).md",
+      "Home.md",
+      "How-to-export-configuration-for-a-quickstart-module-during-pull-request-creation.md",
+      "Maintaining-Quickstart-2-Sites.md",
+      "Minor-Release-Upgrade-Notes.md",
+      "Quickstart-2.11.0-Upgrade-Notes.md",
+      "Quickstart-2.7.0-Upgrade-Notes.md",
+      "Steps-to-create-a-minor-release.md",
+      "Steps-to-create-patch-release(s).md",
+      "Wednesday-meeting-template.md"
+    ]
+  },
+  "separator": ":-",
+  "linkTemplate": "./%s",
+  "menuFile": "_Sidebar.md",
+  "multilang": false,
+  "menuOnly": true
+}
