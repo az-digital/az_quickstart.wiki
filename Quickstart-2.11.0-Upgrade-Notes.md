@@ -18,6 +18,8 @@ https://www.drupal.org/docs/getting-started/system-requirements
 ### WebP Image Conversion
 This release adds a WebP conversion step to all image styles provided by AZ Quickstart and [Drupal core](https://www.drupal.org/node/3421405). A [patch for Drupal core](https://www.drupal.org/project/drupal/issues/3310963) has also been included that adds a directive to the `.htaccess` file included with Drupal core to ensure the WebP image MIME type is supported. Sites hosted on Apache web servers may need to [update their .htaccess files](https://www.drupal.org/node/3456338) to take advantage of this improvement.
 
+If you have custom image styles on your site, you can now upgrade them to include a convert to WEBP step.
+
 ## Preparing your site codebase
 
 **Important:** Every site that you plan on upgrading to 2.11.x should first be updated to use the latest 2.10.x version of Quickstart.
