@@ -12,7 +12,7 @@
 
 6. Ensure GitHub branch protection rules are enabled for the new release branch (e.g. `2.3.x`) for both the `az-digital/az_quickstart` and `az-digital/az-quickstart-scaffolding` repos.
 
-7. In the `az-digital/az-quickstart-pantheon` repository, create a new branch for the next minor release (e.g. `2.9.0`).
+7. In the `az-digital/az-quickstart-pantheon` repository, create a new branch for the next minor release (e.g. `2.9.0-alpha1`).
 > Note: this new branch serves several functions:
 > 1. It allows the maintainers of the upstream to consolidate all non-essential additions.
 > 2. It creates a target for our repository dispatch Github action to create pull requests against.
