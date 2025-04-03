@@ -19,3 +19,6 @@ Possibly, just wait for the PR created in step 3.
 > 1. It allows the maintainers of the upstream to consolidate all non-essential additions.
 > 2. It creates a target for our repository dispatch Github action to create pull requests against.
 > 3. It streamlines the update process for site owners by enabling less frequent updates.
+
+8. Tell your DevOps team which branch on `az-digital/az-quickstart-pantheon` that they can use as their basis for testing.
+> Your DevOps team can create new branches on `az-digital/az-quickstart-pantheon` to conform to their workflow requirements.
