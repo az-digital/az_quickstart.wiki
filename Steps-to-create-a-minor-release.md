@@ -17,6 +17,3 @@
 > 1. It allows the maintainers of the upstream to consolidate all non-essential additions.
 > 2. It creates a target for our repository dispatch Github action to create pull requests against.
 > 3. It streamlines the update process for site owners by enabling less frequent updates.
-
-8. Tell the DevOps team  which branch on `az-digital/az-quickstart-pantheon` they can branch from for testing the release.
-> The DevOps team can create new branches on `az-digital/az-quickstart-pantheon` to conform to their workflow branch name requirements.
