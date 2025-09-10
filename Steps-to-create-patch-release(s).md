@@ -15,7 +15,7 @@ Follow these steps for each `$RELEASE_BRANCH` (e.g. `2.2.x`) that needs a new ne
 3. Run `git cherry-pick` for each `$COMMIT` in the pick list.
 	  ```
 	  # For each main branch $COMMIT reference to be included in the release:
-	  git cherry-pick ${COMMIT}
+	  git cherry-pick -x ${COMMIT}
 	  ```
 
 4. If any errors are encountered, it may be necessary to address merge conflicts and then run `git cherry-pick --continue` or `git cherry-pick --abort` after each `git cherry pick ${COMMIT}` command. Use `git status` to confirm which cherry-pick commands are remaining after you continue.
