@@ -102,6 +102,31 @@ git diff
 ```
 
 ---
+### Finding config filenames
+
+To export config, you need the **machine name** of the config object (e.g., `views.view.az_newsletter`, `media.type.az_accessible_audio`).  
+
+An easy way to find this is through the **Configuration export UI**:
+
+1. Go to `/admin/config/development/configuration/single/export` on your local Quickstart site.  
+2. Choose the **Configuration type** (for example, “View” or “Media type”).  
+3. Select the specific configuration item you are working on.  
+4. At the bottom of the page, look for the **Filename** field — this shows you the config object name to use.  
+
+<img width="491" alt="image" src="https://github.com/user-attachments/assets/5a0607ac-16c8-4943-9622-7ba732c3f38f" />
+
+For example, exporting the “Remote audio” media type shows:
+
+```
+Filename: media.type.az_accessible_audio.yml
+```
+
+Use that value (without the `.yml` extension) in your Drush command:
+
+```bash
+lando drush az-core-config-export-single media.type.az_accessible_audio \
+  > modules/custom/azqs_example/config/install/media.type.az_accessible_audio.yml
+```
 
 ## Finding hidden configuration
 
