@@ -1,10 +1,13 @@
+> [!IMPORTANT]
+> This documentation is deprecated and may be outdated. Please see the updated page at [Maintaining-Quickstart-Sites](https://github.com/az-digital/az_quickstart/wiki/Maintaining-Quickstart-Sites).
+
 ## Creating a Quickstart website project with composer
 
 ### Site to be hosted on Pantheon
 * https://github.com/az-digital/az-quickstart-pantheon
 
 ### Site to be hosted on other platforms
-* https://github.com/az-digital/az-quickstart-scraffolding
+* https://github.com/az-digital/az-quickstart-scaffolding
 
 ## Updating your Quickstart website
 
