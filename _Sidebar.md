@@ -1,11 +1,1 @@
-* [Home](./Home)
-* [Arizona Digital Meetings](./Arizona-Digital-Meetings)
-* [Wednesday meeting template](./Wednesday-meeting-template)
-* [Steps to create a minor release](./Steps-to-create-a-minor-release)
-* [Steps to create patch release(s)](./Steps-to-create-patch-release(s))
-* [Minor Release Upgrade Notes](./Minor-Release-Upgrade-Notes)
-	* [Quickstart 2.11.0 Upgrade Notes](./Quickstart-2.11.0-Upgrade-Notes)
-	* [Quickstart 2.7.0 Upgrade Notes](./Quickstart-2.7.0-Upgrade-Notes)
-* [Maintaining Quickstart Sites](./Maintaining-Quickstart-Sites)
-* [Collaborative custom module development workflow for a Drupal 8 9 10 composer managed site. (Pantheon) (Private Repositories)](./Collaborative-custom-module-development-workflow-for-a-Drupal-8-9-10-composer-managed-site.-(Pantheon)-(Private-Repositories))
-* [How to export configuration for a quickstart module during pull request creation](./How-to-export-configuration-for-a-quickstart-module-during-pull-request-creation)
+ 
