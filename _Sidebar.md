@@ -1,1 +1,5 @@
- 
+* [Home](./Home)
+* [Arizona Digital Meetings](./Arizona-Digital-Meetings)
+* [Steps to create a minor release](./Steps-to-create-a-minor-release)
+* [Steps to create patch release(s)](./Steps-to-create-patch-release(s))
+* [Minor Release Upgrade Notes](./Minor-Release-Upgrade-Notes)
