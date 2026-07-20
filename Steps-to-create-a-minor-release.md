@@ -28,11 +28,11 @@ This page describes the steps to create the initial alpha1 pre-release for a new
 
 8. Ensure the appropriate GitHub branch protection rules are enabled for the new minor release branch for both the `az-digital/az_quickstart` and `az-digital/az-quickstart-scaffolding` repos.
 
-9. In the `az-digital/az-quickstart-pantheon` repository, create a draft pull request for updating the Pantheon upstream to the new minor release version (if one hasn't been created already). See [Update Arizona Quickstart to 3.2.0](/az-digital/az-quickstart-pantheon/pull/399) as an example. Note that the pull request branch should have a name with the form `prepare-3.2.x` and the source branch should be `3.x` (for Quickstart 3 minor releases).
+9. In the `az-digital/az-quickstart-pantheon` repository, create a draft pull request for updating the Pantheon upstream to the new minor release version (if one hasn't been created already). Note that the pull request branch should have a name with the form `prepare-3.3.x` and the source branch should be `3.x` (for Quickstart 3 minor releases). Apart from updating the upstream Quickstart version, other updates may be required or desired: see [Update to Arizona Quickstart 3.3.0 / default to PHP 8.4](/az-digital/az-quickstart-pantheon/pull/408) as an example.
 
 10. If the `az-digital/az-quickstart-pantheon` pull request to update the upstream has already been created, add a commit to update the upstream Quickstart version to the new alpha1 pre-release version. A new commit should be made when each new pre-release is created.
 
-11. In the `az-digital/az-quickstart-pantheon` repository, create a new branch for the alpha1 pre-release (e.g. `3.2.0-alpha1`) with the `prepare-3.2.x` branch as the source.
+11. In the `az-digital/az-quickstart-pantheon` repository, create a new branch for the alpha1 pre-release (e.g. `3.3.0-alpha1`) with the `prepare-3.3.x` branch as the source.
     - Note: this new branch serves several functions:
       1) It allows the maintainers of the upstream to consolidate all non-essential additions.
       2) It creates a target for our repository dispatch Github action to create pull requests against.
